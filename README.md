@@ -1,91 +1,67 @@
-# Hello, World! 👋
+<div align="center">
 
-Thank you for visiting my GitHub profile!
+# Hello, World!<br>Beyond Dimensions!
 
-I’m a Display Optics Engineer involved in AI Transformation (AX) initiatives within the manufacturing industry. While my professional domain expertise is not documented here, I enjoy exploring ideas across software, electronics, and product design.
+**HD2Lab** — Agentic AI Systems, Dynamic Backend Services & Interactive Web Hubs
 
-My projects focus on exploring practical applications of AI, ranging from educational tools and utilities to interactive games.
+[![Web-HQ Portal](https://img.shields.io/badge/Portal-hyangdan2.github.io-7C5CFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://hyangdan2.github.io) [![Backend Server](https://img.shields.io/badge/Server-hd2lab.duckdns.org-1E1B4B?style=for-the-badge&logo=nginx&logoColor=white)](https://hd2lab.duckdns.org/)
 
-All repositories are developed with AI assistance, either partially or extensively, as part of my exploration of AI-assisted development.
+</div>
 
-For questions or inquiries, please feel free to reach out using the contact information below.
+---
 
-Thank you for visiting!
+## Agentic AI Focus
 
-## Featured Projects
+HD2Lab builds modular, local-first, and multi-runtime Agentic AI systems designed to operate across desktop, browser, and server environments.
 
-| [HD2Lab Agent Core Platform (AGCore)](https://hyangdan2.github.io/TechnicalHub/technologies/agent-core-platform/) | [HD2Lab Document Intelligence Service (DocIntel)](https://hyangdan2.github.io/TechnicalHub/technologies/document-intelligence-service/) |
-|:--:|:--:|
-| [![HD2Lab Agent Core Platform demo console showing agent execution events, tool results, and a context budget meter](https://raw.githubusercontent.com/HyangDan2/TechnicalHub/main/assets/profiles/agent-core-platform-demo.png)](https://hyangdan2.github.io/TechnicalHub/technologies/agent-core-platform/) | [![HD2Lab Document Intelligence Service document inspector showing a parsed document tree, chunk details, and extracted figure thumbnails](https://raw.githubusercontent.com/HyangDan2/TechnicalHub/main/assets/profiles/document-intelligence-service-demo.png)](https://hyangdan2.github.io/TechnicalHub/technologies/document-intelligence-service/) |
+- **HDAI** — Standalone Desktop Agent uniting an agentic runtime (`AGCore`), document & tool execution (`AGTools`), portable LLM provider adapters (`DTA`), and a local workspace without relying on hardcoded models or central servers.
+- **CHAI** — Next-generation Agent Runtime & Interface built through structured OSS composition, multi-turn orchestration, and verified execution harnesses.
+- **Micro Agent** — Lightweight, composable micro-agent architectures (`MCP` tool servers and browser-native LangGraph agents like **Rúna**) focused on fast, bounded task execution.
+- **Core Infrastructure** — Shared agentic execution runtime (**AGCore**), document intelligence (**AGTools**), and unified LLM gateway routing.
 
-| [Face Landmark Tracker](https://hyangdan2.github.io/TechnicalHub/technologies/face-landmark-tracker/) | [General Purpose Video/Image Mixer](https://hyangdan2.github.io/TechnicalHub/technologies/general-purpose-video-image-mixer/) |
-|:--:|:--:|
-| [![Face Landmark Tracker showing a drowsiness warning over mock video](https://raw.githubusercontent.com/HyangDan2/TechnicalHub/main/assets/profiles/face-landmark-tracker-dms-warning.jpg)](https://hyangdan2.github.io/TechnicalHub/technologies/face-landmark-tracker/) | [![General Purpose Video/Image Mixer showing two still-image sources mixed in Zig-zag mode](https://raw.githubusercontent.com/HyangDan2/TechnicalHub/main/assets/profiles/general-purpose-video-image-mixer-demo.png)](https://hyangdan2.github.io/TechnicalHub/technologies/general-purpose-video-image-mixer/) |
+## Dynamic Backend Server
 
-> *All repositories, including the projects featured here, comply with the security policies of the company I’m affiliated with. All materials are created in my personal environment and contain no confidential company information. If you have any concerns, please contact me below.*
+- **Live Server:** [hd2lab.duckdns.org](https://hd2lab.duckdns.org/)
+- Self-hosted dynamic backend and Nginx reverse-proxy gateway serving HD2Lab's live AI, Living, and Service endpoints with unified SSO, automated pipelines, and real-time runtime APIs.
 
-## Web-HQ & Hub Sites
+## What We Build
 
-🌐 **Web-HQ** — [hyangdan2.github.io](https://hyangdan2.github.io/) · Hub of apps, games, verified technical projects, and build notes
-
-| Hub | What’s there |
-|:--|:--|
-| [ApplicationHub](https://hyangdan2.github.io/ApplicationHub/) | Web applications that open right in the browser, no install |
-| [GameHub](https://hyangdan2.github.io/GameHub/) | Indie games playable instantly on PC and mobile browsers |
-| [TechnicalHub](https://hyangdan2.github.io/TechnicalHub/) | Verified project directory and system architectures |
-| [InformationHub](https://hyangdan2.github.io/InformationHub/) | Channel digests on a fixed schedule (China AI, US Markets) |
-| [HD2's Diary](https://hyangdan2.github.io/diary/) | Devlog, architecture, troubleshooting, and notes |
-
-## Dynamic Backend & AI Runtime
-
-- **HD2Lab Server** — [hd2lab.duckdns.org](https://hd2lab.duckdns.org/) — Self-hosted dynamic backend and AI runtime (`FastAPI`, `LangGraph`) powering live services beyond static GitHub Pages.
-- **HD2 Launcher** — [hd2lab.duckdns.org/launcher](https://hd2lab.duckdns.org/launcher) — Interactive web launcher and dynamic app workspace hosted on the personal server.
+| Area | Focus |
+| :--- | :--- |
+| **AI Intelligence** | Agent systems, orchestration & knowledge engineering. |
+| **Software Engineering** | Applications, platforms & system architecture. |
+| **Automation** | Intelligent workflows & autonomous operations. |
+| **Vision & Optics** | Computer vision, imaging & optical simulation. |
+| **Data Intelligence** | Statistical computing & predictive modeling. |
+| **Creative Technology** | Digital content, multimedia & interactive experiences. |
 
 ## Tech Stack
 
-**Languages**  
+**Agentic AI & Runtime**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**AI & Agents / Computer Vision**  
-![LangGraph](https://img.shields.io/badge/LangGraph-7FC8FF?style=for-the-badge&logo=langgraph&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-7C5CFF?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
 
 **Backend & Infrastructure**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![systemd](https://img.shields.io/badge/systemd-20232A?style=for-the-badge&logo=linux&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-**Frontend & Static Web**  
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+**Web & Frontend**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-![Eleventy](https://img.shields.io/badge/Eleventy-222222?style=for-the-badge&logo=eleventy&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
-**Desktop & Game Development**  
-![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Phaser](https://img.shields.io/badge/Phaser-8A2BE2?style=for-the-badge&logoColor=white)
-
-## Domain Knowledge
-
-![Display Optics Development · 14 Years](https://img.shields.io/badge/Display%20Optics%20Development-14%20Years-0A66C2?style=for-the-badge)
-
-Display optics development · Optical performance analysis · Design verification
-
-![Computer Vision & Camera Imaging · 2 Years](https://img.shields.io/badge/Computer%20Vision%20%26%20Camera%20Imaging-2%20Years-6C5CE7?style=for-the-badge)
-
-Computer vision · Image processing · Camera and ISP image quality
-
-![Manufacturing AX & Automation](https://img.shields.io/badge/Manufacturing%20AX%20%26%20Automation-Technical%20Leadership-00897B?style=for-the-badge)
-
-Manufacturing workflow digitization · Equipment control · Automation technical support
+**Desktop & CI**  
+![WebView2](https://img.shields.io/badge/WebView2-0078D4?style=for-the-badge&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## Contact
 
-Email: hyperdimensionaldesignlab@gmail.com
+- Email: `hyperdimensionaldesignlab@gmail.com`
